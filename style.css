@@ -1,0 +1,117 @@
+
+/* div{
+    background-color: pink;
+    height: 200px;
+    width: 400px;
+}
+ul{
+    background-color: green;
+}
+
+li{
+    background-color: yellowgreen;
+} */
+.containor{
+    overflow-y:auto;
+    font-family: cursive;
+        width: 400px;
+    background-color: aquamarine;
+    height: 500px;
+    border-radius: 20px;
+    padding: 10px;
+    margin: auto auto;
+    margin-top: 50px;
+    border: 5px solid lightseagreen;
+    color: darkslateblue;
+}
+h1{
+    background-color: #00ff489c;
+    border-radius: 10px;
+    text-align: center;
+}
+ul{
+    list-style-type: decimal;
+}
+.delete{
+    position: absolute;
+    /* margin-left: 50px; */
+    margin-right: 0px;
+}
+#inp{
+    background-color: lightseagreen;
+    width: 250px;
+    height: 30px;
+    border: 3px solid darkslateblue;
+    border-radius: 10px;
+        color: firebrick;
+    font-size: large;
+    font-family: cursive;
+}
+button{
+    font-family: cursive;
+    background-color: lightseagreen;
+    border: 3px solid darkslateblue;
+    border-radius: 10px;
+    color: firebrick;
+    font-size: large;
+    cursor: pointer;
+}
+
+li{
+    line-height: 40px;
+}
+.delete{
+    margin-left: 70px;
+    position: relative;
+}
+.display{
+    display: none;
+}
+
+.alert{
+    width: 140px;
+    height: 70px;
+    background-color: darkslateblue;
+    color: red;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    left: -45%;
+    position: absolute;
+    transition: all .5s ease-out;
+    font-family: cursive;
+}
+.message {
+     width: 140px;
+    height: 70px;
+    color: darkslateblue;
+    background-color: #00ff489c;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    left: -45%;
+    position: relative;
+    transition: all .5s ease-out;
+    font-family: cursive;
+    z-index: 2;
+    position: absolute;
+}
+
+
+@media only screen and (max-width: 430px) {
+    .containor{
+        width:  245px;
+    }
+    #inp{
+        width: 230px;
+    }
+    .alert{
+                top: 0px;
+    }
+    .message{
+        top: 0;
+    }
+}
+
